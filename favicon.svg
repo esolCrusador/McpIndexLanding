@@ -2,7 +2,7 @@
   <rect width="64" height="64" rx="16" fill="#121218"/>
   <g fill="none" stroke-width="7" stroke-linecap="round">
     <path d="M16 20h32" stroke="#ffffff"/>
-    <path d="M16 32h18" stroke="#8f6bff"/>
+    <path d="M16 32h18" stroke="#ffffff"/>
     <path d="M16 44h32" stroke="#ffffff"/>
   </g>
 </svg>
