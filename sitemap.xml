@@ -2,37 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mcpindex.pro/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/mcp</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/agent-skills</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/mcp-development</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/submit</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/featured-listing</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/build-custom-mcp</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -86,73 +86,823 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://mcpindex.pro/mcp/figma</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/brave-search</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/browserbase</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/cloudflare</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/docker</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/fetch</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/filesystem</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/firecrawl</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/git</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/memory</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/mongodb</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/playwright</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/postgres</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/redis</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/sentry</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/sequential-thinking</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/sqlite</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/tavily</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/exa</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/kubernetes</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/puppeteer</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/vercel</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/gitlab</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/jira</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/salesforce</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/shopify</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/wordpress</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/elasticsearch</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/grafana</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/airtable</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/snowflake</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/google-drive</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/gmail</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/datadog</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/mysql</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/postman</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/perplexity</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/elevenlabs</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/snyk</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/jenkins</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/godot</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/google-sheets</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/bigquery</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/serena</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/context7</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/chrome-devtools</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/blender-model-context-protocol</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/task-master</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/gpt-researcher</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/apify</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/firebase</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/azure</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/terraform</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/netlify</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/railway</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/render</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/circleci</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/neon</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/clickhouse</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/neo4j</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/qdrant</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/pinecone</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/prisma</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/planetscale</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/convex</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/meilisearch</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/metabase</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/jetbrains</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/hugging-face</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/storybook</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/clerk</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/expo</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/gitbook</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/mintlify</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/apollo-graphql</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/sanity</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/asana</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/clickup</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/todoist</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/dropbox</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/calendly</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/zapier</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/trello</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/monday</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/plaid</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/square</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/quickbooks</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/paypal</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/browser-use</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/skyvern</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/jina-ai</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/semgrep</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/sonarqube</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/twilio</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/intercom</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/resend</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/posthog</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/pagerduty</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/canva</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/mcp/miro</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://mcpindex.pro/categories/developer-tools</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/categories/productivity</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/categories/databases</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/categories/communication</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/categories/e-commerce</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/categories/crm-sales</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/categories/api-development</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/clients/cursor</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/clients/claude</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/clients/windsurf</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/clients/vs-code</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/clients/chatgpt</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/clients/zed</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/sherpa-onnx-local-text-to-speech</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/background-coding-agent</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/meme-maker-1</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/agent-skill-creator-1787994711990</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/openclaw-channel-configurator</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/taskflow-inbox-triage-2</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/1password-cli-1</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/diagram-maker-visualizer</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/gh-issues-auto-fixer</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/discord-integration</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/gateguard-pre-action-gate</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/quarkus-verification</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/jira-integration-1787987597169</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/prompt-optimizer-1787987586910</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/data-scraper-agent-1787987361184</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/skill-compliance-checker</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/repository-asset-auditor-2</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/cross-platform-social-distributor</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/deep-research-1787987608435</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/strategic-context-compaction-1787987503518</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/exa-neural-search-1787987602920</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/market-research-intelligence-1787987613965</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/react-code-fix-linter</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/implement-spec</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/github-integration-3</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/ordercli-food-delivery-manager</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/google-workspace-cli-assistant</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/coding-agent-orchestrator-1</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/ecc-repository-conventions</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/plankton-code-quality-enforcement-1783628231058</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/gget-bioinformatics-toolkit-6</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/frontend-slides-1783631451371</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/uspto-patent-trademark-database-3</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/performance-benchmarking-regression</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/continuous-learning-instincts-1783631613845</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/api-connector-builder-1783632114481</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/git-workflow-best-practices-8</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/council-decision-strategy</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/laravel-package-discovery-3</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/remotion-video-creation-1783631410460</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/gan-style-development-harness-1</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/production-mle-workflow-1</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/frontend-development-patterns-1783631635233</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/production-readiness-auditor-3</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/security-bounty-hunter-1783631355242</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/ai-regression-testing-optimizer</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/liquid-glass-design-system-1783627767422</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/seo-optimization-technical-audit</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/brand-voice-engine-4</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mcpindex.pro/agent-skills/claude-devfleet-1783631878070</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mcpindex.pro/mcp-development/addprocess</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
